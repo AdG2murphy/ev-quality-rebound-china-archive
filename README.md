@@ -35,7 +35,7 @@ Tested with Python 3.13; package versions are pinned in `requirements.txt`.
 
 `code/pipeline/` is the **reference implementation** of the full analysis, organised by result block: `cohort_fleet_model/` (fleet stock-and-retirement model), `R1_service_redundancy/`, `R2_vehicle_choice/`, `R3_carbon_and_rebound/`, and `R4_policy/`. It documents, step by step, how the processed datasets in `data/processed/` are derived from the underlying inputs.
 
-These scripts are provided for transparency and are **not expected to run end-to-end from this repository**: they read intermediate and raw inputs (vehicle driving/charging records, the full vehicle-specification database, survey microdata, and industry statistics) that are described in Supplementary Note 1 but, where proprietary or licensed, are **not redistributed here** (see "Data sources and access"). The figures are fully reproducible from the shipped `data/processed/` files using the scripts in `code/figures/`.
+These scripts are provided for transparency and are **not expected to run end-to-end from this repository**: they read intermediate and raw inputs (vehicle driving/charging records, the full vehicle-specification database, survey microdata, and industry statistics) that are described in Supplementary Note 1 but, where proprietary or licensed, are **not redistributed here** (see "Data availability"). The figures are fully reproducible from the shipped `data/processed/` files using the scripts in `code/figures/`.
 
 ## Data dictionary
 
@@ -118,16 +118,20 @@ Four policy families — `weight_tax` (knob `tau`,`version`), `fixed_tax` (knob 
 - **`frontier_grid.csv`** / **`netcarbon_grid.csv`** — the Fig 5 frontier and net-carbon tables recomputed for every (`alpha`,`wtp`) pair.
 - **`substitute_mobility_grid.csv`** — net carbon under the three mobility-substitution assumptions (forgo / old_ev / petrol) across the grid.
 
-## Data sources and access
+## Data availability
 
-The processed data here are derived from the sources described in Supplementary Note 1. Publicly available inputs (industry and government statistics from CABIA, the Ministry of Public Security and Ministry of Transport, the National Bureau of Statistics, municipal communiqués, and CATARC) can be obtained from their original providers. The vehicle specification database was compiled from publicly accessible Autohome configuration pages. **The raw vehicle driving and charging records are proprietary and are not included here; they are available from <TO FILL: data provider name> on reasonable request, subject to <TO FILL: access/confidentiality conditions>.**
+The processed and intermediate data generated in this study are deposited in the Zenodo repository under accession code https://doi.org/10.5281/zenodo.25148505. The sources of third-party data used in this study are cited in the Methods and Supplementary Information. Access to the restricted driving and charging records may be considered for approved research collaborations, subject to the underlying data-use agreement and the execution of an appropriate data-use agreement. Requests may be directed to the corresponding author.
+
+## Code availability
+
+The code generated in this study is deposited in the same Zenodo repository (https://doi.org/10.5281/zenodo.25148505) and is also available at https://github.com/AdG2murphy/ev-quality-rebound-china. The code was developed and tested with Python 3.13; dependency versions are pinned in `requirements.txt`.
 
 ## License
 
-Code is released under the MIT license (see `LICENSE`; fill in the copyright holder there). Data in `data/processed/` are released under CC BY 4.0.
+Code is released under the MIT license (see `LICENSE`). Data in `data/processed/` are released under CC BY 4.0.
 
 ## Citation
 
 If you use this repository, please cite:
 
-<TO FILL: author list>. Electric vehicle quality rebound offsets technological emissions savings in China. <TO FILL: journal>, <TO FILL: year>. <TO FILL: DOI assigned at acceptance>.
+Zhao, Q. et al. Electric vehicle quality rebound offsets technological emissions savings in China. <TO FILL: journal>, <TO FILL: year>. <TO FILL: article DOI assigned at publication>.

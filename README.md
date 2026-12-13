@@ -129,9 +129,3 @@ The code generated in this study is deposited in the same Zenodo repository (htt
 ## License
 
 Code is released under the MIT license (see `LICENSE`). Data in `data/processed/` are released under CC BY 4.0.
-
-## Citation
-
-If you use this repository, please cite:
-
-Zhao, Q. et al. Electric vehicle quality rebound offsets technological emissions savings in China. <TO FILL: journal>, <TO FILL: year>. <TO FILL: article DOI assigned at publication>.

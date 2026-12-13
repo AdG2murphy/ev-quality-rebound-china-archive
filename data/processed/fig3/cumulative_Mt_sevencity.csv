@@ -1,0 +1,13 @@
+﻿adoption_scenario,carbon_scenario,stage,E_A_Mt,E_B_Mt,E_C_Mt,tech_benefit_Mt,dE_R_Mt,true_ratio_pct
+enhanced,central_S1_mid_mid,total,1843.8385,1475.0435,1510.31,368.7949,35.2665,9.5626
+enhanced,central_S1_mid_mid,manufacturing,1471.2201,1118.7671,1151.4448,352.453,32.6777,9.2715
+enhanced,central_S1_mid_mid,use,358.8202,346.4779,348.8483,12.3424,2.3704,19.2057
+enhanced,central_S1_mid_mid,eol,13.7976,9.7999,10.0166,3.9977,0.2167,5.4215
+enhanced,min_27combos,total,1659.9969,1215.0549,1244.6757,262.9437,29.6208,6.6572
+enhanced,max_27combos,total,2030.6154,1764.9025,1806.7329,444.942,41.8303,15.7427
+enhanced,min_27combos,manufacturing,1404.6368,971.7401,999.64,244.4236,27.9,6.4449
+enhanced,max_27combos,manufacturing,1530.6037,1286.1802,1324.3519,432.8968,38.1717,15.617
+enhanced,min_27combos,use,241.5627,233.5159,235.0193,8.0468,1.5034,18.6834
+enhanced,max_27combos,use,486.2126,468.9213,472.3644,17.2913,3.443,19.912
+enhanced,min_27combos,eol,13.7976,9.7999,10.0166,3.9977,0.2167,5.4215
+enhanced,max_27combos,eol,13.7976,9.7999,10.0166,3.9977,0.2167,5.4215

@@ -1,0 +1,4 @@
+﻿material,primary_carbon_intensity,secondary_carbon_intensity,primary_power_share,secondary_power_share,non_power_reduction,non_power_floor_year,penetration_2025,penetration_2050_anchor_slow,penetration_2050_anchor_mid,penetration_2050_anchor_fast,penetration_shape,penetration_cap
+steel,2.38,0.3,0.45,0.85,0.1,2050,0.22,0.3,0.5,0.6,cap_asymptote,0.9
+aluminum,16.38,0.6,0.72,0.4,0.12,2050,0.22,0.26,0.4,0.52,cap_asymptote,0.75
+other,3.075,3.075,0.0,0.0,0.0,2050,0.0,0.0,0.0,0.0,none,0.0

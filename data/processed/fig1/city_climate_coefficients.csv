@@ -1,0 +1,8 @@
+﻿city,coldest_month_meanT_C,eta_lowtemp,eta_city,k_climate,ECR_peak_month,ECR_min_month,peak_season
+Beijing,-3.1,0.974,0.7169,1.556,Jan,May,winter_heating
+Shanghai,4.8,0.985,0.725,1.259,Jan,Apr,winter_heating
+Guangzhou,13.9,0.998,0.7345,1.161,Sep,Feb,summer_AC
+Shenzhen,15.0,1.0,0.736,1.158,May,Feb,summer_AC
+Nanjing,2.7,0.982,0.7228,1.256,Dec,Apr,winter_heating
+Chengdu,5.6,0.986,0.7257,1.165,Dec,May,winter_heating
+Chongqing,7.8,0.99,0.7286,1.191,Jan,May,winter_heating

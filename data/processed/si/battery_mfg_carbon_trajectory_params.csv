@@ -1,0 +1,24 @@
+﻿group,parameter,symbol,LFP,NMC,unit
+A_structure,anchor_carbon_intensity_2025,I0,69.1,101.5,kgCO2/kWh
+A_structure,electrification_rate_2025_power_share,p_e,0.25,0.2,share
+A_structure,power_bucket_start,E0,17.3,20.3,kgCO2/kWh
+A_structure,irreducible_chemical_floor,c_floor,9.3,25.1,kgCO2/kWh
+A_structure,electrifiable_base,R0,42.5,56.1,kgCO2/kWh
+A_structure,non_power_process_efficiency_learning_rate,r_s,0.022,0.015,per_year
+A_structure,r_s_oat_sensitivity_band,r_s_band,"[0.005,0.035]","[0.005,0.035]",per_year
+B_floor,mineral_processing_emission_share,share_mineral_processing,0.35,0.55,share
+B_floor,mineral_processing_irreducible_chem_share,irr_mineral_processing,0.25,0.35,ratio
+B_floor,cell_mfg_emission_share,share_cell_mfg,0.5,0.15,share
+B_floor,cell_mfg_irreducible_chem_share,irr_cell_mfg,0.05,0.05,ratio
+B_floor,active_material_emission_share,share_active_material,0.15,0.25,share
+B_floor,active_material_irreducible_chem_share,irr_active_material,0.15,0.15,ratio
+B_floor,other_emission_share,share_other,0.0,0.05,share
+B_floor,other_irreducible_chem_share,irr_other,0.2,0.2,ratio
+C_scenario,method,phi_method,electrification_multiplier_method_industrial,same,-
+C_scenario,electrification_multiplier_slow_steps,mult_slow,1.4,1.4,×(2023→2050)
+C_scenario,electrification_multiplier_mid_aps,mult_mid,1.95,1.95,×(2023→2050)
+C_scenario,electrification_multiplier_fast_nze,mult_fast,2.35,2.35,×(2023→2050)
+C_scenario,rate2050_slow_mid_fast,rate2050,LFP 35/49/59%,NMC 28/39/47%,share_of_total_mfg_carbon
+C_scenario,rate2030_check,rate2030,LFP 27/31/34%,NMC 22/25/27%,share_of_total_mfg_carbon
+C_scenario,electrification_rate_cap,erate_max,0.865,0.753,share_of_total_mfg_carbon
+C_scenario,phi_post2060,phi_post2060,continued_saturation_to_cap_C,same,-
